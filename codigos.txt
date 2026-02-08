@@ -1,0 +1,42 @@
+bison -d parser.y
+flex lexer.l
+gcc -o compilador_foquita lex.yy.c parser.tab.c
+chcp 65001
+.\compilador_foquita.exe
+
+C:\Users\look4\OneDrive\Documentos\UTN\Sintaxis\lenguajeprogramacion
+
+codigos para ejemplificar
+
+Ejercicio 1: 
+inicia_foquita
+foquita resultado = (3 + 5) * 2;
+termina_foquita
+
+Ejercicio 2: error lexicErrorCount
+
+inicia_foquita
+foquita 💀 = 5;
+termina_foquita
+
+Ejercicio 3: error Sintaxis
+inicia_foquita
+foquita a = ;
+termina_foquita
+
+
+if 
+
+inicia_foquita
+mientras_lafoquita (2 > 1) {
+}
+termina_foquita
+
+bucle
+
+inicia_foquita
+mientras_lafoquita (2 > 1) {
+}
+termina_foquita
+
+
